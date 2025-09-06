@@ -1,0 +1,6 @@
+<h2>Admin Dashboard</h2>
+<ul>
+  {% for p in progress %}
+    <li>{{ p.student.username }} - {{ p.module.title }} - Score: {{ p.score }}</li>
+  {% endfor %}
+</ul>
